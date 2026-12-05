@@ -12,13 +12,6 @@ Django-тренажёр горячих клавиш macOS: курсы, урок�
 - Django Admin
 - Регистрация, вход, выход, восстановление пароля
 
-## Скриншоты
-
-![Главная](docs/screenshots/home.png)
-![Урок](docs/screenshots/lesson.png)
-![Тренажёр](docs/screenshots/training.png)
-![Физическая тренировка](docs/screenshots/physical-training.png)
-
 ## Архитектура
 
 ```text
